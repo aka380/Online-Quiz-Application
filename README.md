@@ -1,6 +1,6 @@
 # Online Quiz Application
 
-A timed web development quiz built with HTML, CSS and JavaScript.
+A timed web development quiz built with HTML.
 
 ## Run
 
